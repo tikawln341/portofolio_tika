@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #121212;
+    --bg-overlay: rgba(255, 255, 255, 0.55);
+  }
+
+  .dark {
+    --background: #121212;
+    --foreground: #ffffff;
+    --bg-overlay: rgba(18, 18, 18, 0.55);
+  }
+
+  * {
+    cursor: url('/cursor.svg'), auto;
+  }
+
+  a,
+  button,
+  [role='button'] {
+    cursor: url('/cursor.png'), pointer;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    background-image:
+      linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+      url('/background.svg');
+    background-repeat: repeat;
+    background-size: 420px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
