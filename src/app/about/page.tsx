@@ -77,11 +77,10 @@ export default function AboutPage() {
             <TransitionLink
               href="/education"
               label="Next: Education"
-              title="Lanjut ke halaman Education"
               className="group flex h-12 w-12 items-center justify-center rounded-full border-4 border-black-primary bg-yellow-primary text-black-primary shadow-button shadow-black-primary transition-transform hover:scale-110 md:h-14 md:w-14"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-black-primary transition-transform duration-200 group-hover:rotate-45">
-                <FiArrowUpRight className="text-lg font-bold md:text-xl" />
+                <FiArrowUpRight className="text-lg font-extrabold" />
               </span>
             </TransitionLink>
           </motion.div>

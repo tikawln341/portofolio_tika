@@ -37,7 +37,7 @@ const educationItems: EducationItem[] = [
     category: 'committee',
     description:
       'Berpartisipasi aktif sebagai panitia pelaksana kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) di Politeknik Negeri Padang Kampus Tanah Datar (No. Sertifikat: 001/PKKMB/PNP-TD/VIII/2025).',
-    credentialUrl: '/cert-pkkmb-2025.jpg',
+    credentialUrl: '/cert-pkkmb-2025.jpeg',
   },
   {
     title: 'Panitia Festival Karya Inovatif — Turnamen VolleyBall',
@@ -104,10 +104,10 @@ export default function EducationPage() {
               2024 – Sekarang (Semester 5)
             </span>
             <h2 className="text-xl font-extrabold md:text-2xl">
-              {tikaData.education.institution}
+              {tikaData.education.campus}
             </h2>
             <p className="mt-1 text-sm font-semibold text-slate-600 md:text-base">
-              {tikaData.education.program} • NIM: {tikaData.education.nim} • IPK
+              {tikaData.education.major} • NIM: {tikaData.education.nim} • IPK
               3,64/4,00
             </p>
           </div>

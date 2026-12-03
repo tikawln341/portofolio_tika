@@ -66,12 +66,12 @@ const projectsList: ProjectItem[] = [
     statusNote: 'UI/UX Prototype & System Flow',
   },
   {
-    title: 'Personal Portfolio Website (Portfolio-v2)',
+    title: 'Personal Portfolio Website (portofolio_tika)',
     category: 'Frontend Web',
     description:
-      'Merancang dan membangun situs portofolio interaktif dengan animasi scroll Framer Motion, transisi halaman dinamis, serta tata letak responsif bergaya neo-brutalism.',
+      'Merancang dan membangun situs portofolio interaktif menggunakan Next.js App Router, animasi scroll Framer Motion, transisi halaman dinamis, serta tata letak responsif bergaya neo-brutalism.',
     techStack: ['Next.js', 'React', 'Tailwind CSS', 'Framer Motion'],
-    repoUrl: 'https://github.com/tikawln341',
+    repoUrl: 'https://github.com/tikawln341/portofolio_tika',
   },
 ]
 
